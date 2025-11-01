@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    max-width: 400px;
+    margin: 100px auto;
+    background: #d0d0c5
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+@font-face {
+    font-family: timer;
+    src: url("timer.ttf")
+}
+
+.home, .guest {
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+
+.main {
+    background: #1b244a;
+    border: 3px solid #ffffff;
+    border-radius: 10px;
+}
+
+#home-score-div, #guest-score-div {
+    background: #000000;
+    border-radius: 5px;
+    color: #ffffff;
+    width: 120px;
+    height: 100px;
+    display:flex;
+    justify-content: space-around;
+
+}
+
+#home-score, #guest-score {
+    font-family: timer;
+    font-size: 50px;
+    color:brown;
+
+}
+
+
+
+.button {
+    font-family: timer;
+    background: none;
+    border: 1px solid #9aabd8;
+    border-radius: 3px;
+    color: #ffffff;
+    width: 36px;
+    height: 30px;
+    margin-top: 10px;
+}
+
+
+
+.new-game {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    border: none;
+    outline: none;
+    color:#1b244a;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 5px;
+    background: linear-gradient( 225deg, #ffffff, #fd0303)
+}
+
+#new-game {
+    padding: 20px
+}
